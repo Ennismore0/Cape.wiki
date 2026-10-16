@@ -1,1 +1,1 @@
-placeholder
+Support the mod! [https://modrinth.com/mod/cape.](https://modrinth.com/mod/cape.)
