@@ -1,5 +1,10 @@
+### Contributors
 * DashLev
 * FluMc
 * Zzz734
 * xX_zytherx_Xx
 * Wh1teou1
+* obsi_cpvp
+* kingriley045_540
+### Testers
+* obsi_cpvp
