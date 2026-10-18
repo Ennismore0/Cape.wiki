@@ -6,5 +6,6 @@
 * Wh1teou1
 * obsi_cpvp
 * kingriley045_540
+* StrikeOThunder
 ### Testers
 * obsi_cpvp
