@@ -1,1 +1,0 @@
-### In the olden days of Cape, we would have given you a multiple-page essay on how to modify the code to allow your cape. Nowadays, we have an "`Upload Custom Cape`" button.
